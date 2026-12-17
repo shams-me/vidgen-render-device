@@ -1,0 +1,9 @@
+# Render device utility (python -m render_device) — run from a checkout of this repo
+httpx>=0.27
+fastapi>=0.110
+uvicorn>=0.29
+python-multipart>=0.0.9
+playwright==1.65.3
+pydantic-settings>=2.2
+pillow>=10
+psutil>=5.9
